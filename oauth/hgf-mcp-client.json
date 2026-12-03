@@ -1,0 +1,16 @@
+{
+  "client_id": "https://cheolmanjang.github.io/ChatGPT/oauth/hgf-mcp-client.json",
+  "client_name": "AIFS GPT MCP Higgsfield SQL CLR",
+  "client_uri": "https://cheolmanjang.github.io/ChatGPT/",
+  "redirect_uris": [
+    "http://127.0.0.1:49183/callback/"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
